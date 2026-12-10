@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FERRARI — Ultimate Hypercar Collection. Dunyodagi eng mashhur 9 brend va 150 ta noyob supercar jamlangan premium avtomobil platformasi." />
+  <title>FERRARI — ULTIMATE HYPERCAR COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Left: Logo + Brand Name -->
+      <a href="#hero" class="nav-brand" aria-label="Ferrari Bosh sahifa">
+        <span class="brand-shield" aria-hidden="true">
+          <svg viewBox="0 0 64 80" width="34" height="42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 6H56V42C56 58 43 70 32 76C21 70 8 58 8 42V6Z" fill="#C8A45D" stroke="#FFFFFF" stroke-width="2"/>
+            <path d="M12 10H52V41C52 54.5 41 65 32 70.5C23 65 12 54.5 12 41V10Z" fill="#080808"/>
+            <rect x="12" y="10" width="40" height="7" fill="#DC0000"/>
+            <path d="M35 23C32 23 29.5 25 28 28L23 35L27 37L25 46L21 53L25 55L30 47L33 56L37 55L35 45L41 42L43 37L38 35C40 31.5 41 27 38.5 24.5C37.5 23.5 36.2 23 35 23Z" fill="#C8A45D"/>
+            <circle cx="32" cy="61" r="2.2" fill="#DC0000"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">FERRARI</span>
+          <span class="brand-subtitle">HYPERCAR COLLECTION</span>
+        </span>
+      </a>
+
+      <!-- Center: Navigation Links & Dropdowns -->
+      <nav class="nav-menu" id="navMenu" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#hero" class="nav-link active" data-scroll="hero">Bosh sahifa</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#catalog" class="nav-link" data-brand-filter="Ferrari">
+              Ferrari <span class="chevron" aria-hidden="true">▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <button type="button" class="dropdown-item" data-brand-filter="Ferrari">Barcha Ferrari (35)</button>
+              <button type="button" class="dropdown-item" data-brand-filter="Ferrari" data-preset="limited">Ferrari Limited &amp; Icona</button>
+              <button type="button" class="dropdown-item" data-section="exclusive-collection">XX Track Programme</button>
+              <button type="button" class="dropdown-item" data-section="brand-history">Maranello Tarixi</button>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link" data-brand-filter="Bentley">Bentley</a>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link" data-brand-filter="Bugatti">Bugatti</a>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link" data-brand-filter="Lamborghini">Lamborghini</a>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link" data-brand-filter="McLaren">McLaren</a>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link" data-brand-filter="Pagani">Pagani</a>
+          </li>
+          <li class="nav-item">
+            <a href="#catalog" class="nav-link" data-brand-filter="Koenigsegg">Koenigsegg</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#limited-edition" class="nav-link" data-scroll="limited-edition">
+              Limited Edition <span class="chevron" aria-hidden="true">▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <button type="button" class="dropdown-item" data-section="limited-edition">Limited Edition Bo‘limi</button>
+              <button type="button" class="dropdown-item" data-preset="limited">Katalogdagi Limited Seriyalar</button>
+              <button type="button" class="dropdown-item" data-brand-filter="Porsche">Porsche (10)</button>
+              <button type="button" class="dropdown-item" data-brand-filter="Aston Martin">Aston Martin (10)</button>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#rare-collection" class="nav-link" data-scroll="rare-collection">
+              Noyob avtomobillar <span class="chevron" aria-hidden="true">▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <button type="button" class="dropdown-item" data-section="rare-collection">Rare Collection (1-of-1 / Ultra Rare)</button>
+              <button type="button" class="dropdown-item" data-section="top-10">Top 10 Supercars</button>
+              <button type="button" class="dropdown-item" data-section="most-expensive">Eng Qimmat Avtomobillar</button>
+              <button type="button" class="dropdown-item" data-section="luxury-automobiles">Luxury Automobiles</button>
+              <button type="button" class="dropdown-item" data-section="new-arrivals">New Arrivals</button>
+              <button type="button" class="dropdown-item" data-section="exclusive-collection">Exclusive Track Collection</button>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#brand-history" class="nav-link" data-scroll="brand-history">Biz haqimizda</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right: Search, Profile, Cart, Mobile Hamburger -->
+      <div class="nav-actions">
+        <button type="button" class="nav-icon-btn" id="navSearchBtn" aria-label="Qidiruv" title="Qidiruv">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7.5" />
+            <path d="M20 20L16.5 16.5" stroke-linecap="round" />
+          </svg>
+          <span class="btn-label-desktop">Qidiruv</span>
+        </button>
+
+        <button type="button" class="nav-icon-btn" id="navProfileBtn" aria-label="Profil" title="Kolleksioner profili">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4.5 20C4.5 16.2 7.8 14 12 14C16.2 14 19.5 16.2 19.5 20" stroke-linecap="round" />
+          </svg>
+          <span class="btn-label-desktop">Profil</span>
+        </button>
+
+        <button type="button" class="nav-cart-btn" id="navCartBtn" aria-label="Savatcha">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 6H21L19.5 14.5H8L6 6Z" stroke-linejoin="round" />
+            <path d="M6 6L5 3H2" stroke-linecap="round" />
+            <circle cx="9.5" cy="19" r="1.5" fill="currentColor" />
+            <circle cx="17.5" cy="19" r="1.5" fill="currentColor" />
+          </svg>
+          <span>SAVATCHA</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Mobil menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <main>
+    <section class="hero-section" id="hero">
+      <div class="hero-media">
+        <img
+          id="heroImage"
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ferrari_Daytona_SP3_front_side_at_CF_2022.jpg/1280px-Ferrari_Daytona_SP3_front_side_at_CF_2022.jpg"
+          alt="Ferrari Daytona SP3 Ultimate Hypercar"
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-red-glow" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot"></span>
+          MARANELLO ATELIER • 150 CURATED HYPERCARS
+        </div>
+        <h1 class="hero-title">THE ART OF SPEED</h1>
+        <p class="hero-subtitle">Discover the World's Most Exclusive Supercars</p>
+        <p class="hero-desc">
+          Ferrari afsonalari va dunyoning eng nodir giperkarlari jamlangan raqamli premium avtosalon.
+          9 ta nufuzli brend, 150 ta noyob avtomobil, to‘liq texnik tavsif va demo kolleksiya buyurtma tizimi.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#catalog" class="btn btn-primary" id="exploreCollectionBtn">
+            EXPLORE COLLECTION
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#limited-edition" class="btn btn-outline-gold" id="discoverMoreBtn">
+            DISCOVER MORE
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <span class="stat-value">150</span>
+            <span class="stat-label">Eksklyuziv Avtomobil</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat-item">
+            <span class="stat-value">9</span>
+            <span class="stat-label">Afsonaviy Brend</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat-item">
+            <span class="stat-value">490+ <small>km/h</small></span>
+            <span class="stat-label">Maksimal Tezlik</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat-item">
+            <span class="stat-value">1,800+ <small>HP</small></span>
+            <span class="stat-label">Giperkar Quvvati</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#limited-edition" class="hero-scroll-indicator" aria-label="Pastga tushish">
+        <span>SCROLL</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ==================== BRAND MARQUEE STRIP ==================== -->
+    <section class="brands-strip" aria-label="Avtomobil brendlari">
+      <div class="container brands-strip-inner">
+        <button type="button" class="brand-chip" data-brand-filter="Ferrari">Ferrari <span>35</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Bentley">Bentley <span>20</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Bugatti">Bugatti <span>20</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Lamborghini">Lamborghini <span>20</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="McLaren">McLaren <span>15</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Pagani">Pagani <span>10</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Koenigsegg">Koenigsegg <span>10</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Porsche">Porsche <span>10</span></button>
+        <button type="button" class="brand-chip" data-brand-filter="Aston Martin">Aston Martin <span>10</span></button>
+      </div>
+    </section>
+
+    <!-- ==================== LIMITED EDITION SECTION ==================== -->
+    <section class="section limited-section" id="limited-edition">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ATELIER COLLECTOR SERIES</span>
+          <h2 class="section-title">LIMITED EDITION COLLECTION</h2>
+          <p class="section-subtitle">
+            Dunyo bo‘ylab sanoqli nusxalarda yaratilgan eng noyob va tarixiy giperkarlar to‘plami.
+            Har bir model maxsus kolleksiya maqomiga ega.
+          </p>
+        </div>
+
+        <div class="limited-grid" id="limitedEditionGrid"></div>
+
+        <div class="section-footer-cta">
+          <button type="button" class="btn btn-outline-red" id="viewAllLimitedInCatalog">
+            KATALOGDA BARCHA LIMITED EDITION MODELLARNI KO‘RISH →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MAIN 150-CAR CATALOG & FILTERS ==================== -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">COMPLETE 150-CAR ARCHIVE</span>
+          <h2 class="section-title">ULTIMATE HYPERCAR CATALOG</h2>
+          <p class="section-subtitle">
+            Barcha 150 ta avtomobilni brend, narx, ishlab chiqarilgan yil va noyoblik darajasi bo‘yicha qidiring va saralang.
+          </p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="catalog-controls reveal">
+          <div class="controls-top-row">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="7.5" />
+                <path d="M20 20L16.5 16.5" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Avtomobil nomi, brendi yoki dvigateli bo‘yicha qidiruv..."
+                aria-label="Avtomobil qidirish"
+              />
+            </div>
+
+            <div class="sort-box">
+              <label for="sortSelect">Saralash:</label>
+              <select id="sortSelect" aria-label="Avtomobillarni saralash">
+                <option value="default">Standart tartib (150)</option>
+                <option value="price-desc">Narx: Qimmatdan Arzonga</option>
+                <option value="price-asc">Narx: Arzondan Qimmatga</option>
+                <option value="year-desc">Yil: Yangidan Eskiga</option>
+                <option value="year-asc">Yil: Eskidan Yangiga</option>
+                <option value="speed-desc">Maksimal tezlik (km/h)</option>
+                <option value="hp-desc">Ot kuchi (HP)</option>
+                <option value="rare-asc">Noyobligi (Eng kam nusxa)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Preset Mode Pills -->
+          <div class="preset-row" id="presetFilters">
+            <button type="button" class="preset-btn active" data-preset="all">Barcha avtomobillar (150)</button>
+            <button type="button" class="preset-btn" data-preset="limited">LIMITED EDITION</button>
+            <button type="button" class="preset-btn" data-preset="expensive">Eng qimmat avtomobillar</button>
+            <button type="button" class="preset-btn" data-preset="rarest">Eng noyob avtomobillar</button>
+          </div>
+
+          <!-- Brand Filter Pills -->
+          <div class="brand-filter-row" id="brandFilterRow">
+            <button type="button" class="filter-pill active" data-brand="All">Barchasi (150)</button>
+            <button type="button" class="filter-pill" data-brand="Ferrari">Ferrari (35)</button>
+            <button type="button" class="filter-pill" data-brand="Bentley">Bentley (20)</button>
+            <button type="button" class="filter-pill" data-brand="Bugatti">Bugatti (20)</button>
+            <button type="button" class="filter-pill" data-brand="Lamborghini">Lamborghini (20)</button>
+            <button type="button" class="filter-pill" data-brand="McLaren">McLaren (15)</button>
+            <button type="button" class="filter-pill" data-brand="Pagani">Pagani (10)</button>
+            <button type="button" class="filter-pill" data-brand="Koenigsegg">Koenigsegg (10)</button>
+            <button type="button" class="filter-pill" data-brand="Porsche">Porsche (10)</button>
+            <button type="button" class="filter-pill" data-brand="Aston Martin">Aston Martin (10)</button>
+          </div>
+
+          <div class="catalog-status-bar">
+            <span id="catalogResultCount">Ko‘rsatilmoqda: <strong>150</strong> ta avtomobil</span>
+            <button type="button" class="reset-filters-btn" id="resetFiltersBtn">Filtrlarni tozalash ↺</button>
+          </div>
+        </div>
+
+        <!-- 150 Cars Grid -->
+        <div class="cars-grid" id="catalogGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="catalogEmptyState">
+          <h3>Hech qanday avtomobil topilmadi</h3>
+          <p>Qidiruv so‘zini o‘zgartiring yoki filtrlarni qayta tiklang.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Barcha 150 avtomobilni ko‘rsatish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TOP 10 SUPERCARS ==================== -->
+    <section class="section top10-section" id="top-10">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PERFORMANCE PINNACLE</span>
+          <h2 class="section-title">TOP 10 SUPERCARS</h2>
+          <p class="section-subtitle">
+            Maksimal tezlik, aerodinamika va muhandislik quvvati bo‘yicha dunyo reytingining mutlaq yetakchilari.
+          </p>
+        </div>
+        <div class="top10-grid" id="top10Grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== MOST EXPENSIVE CARS ==================== -->
+    <section class="section expensive-section" id="most-expensive">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">AUCTION &amp; COLLECTOR VAULT</span>
+          <h2 class="section-title">MOST EXPENSIVE CARS</h2>
+          <p class="section-subtitle">
+            Auksion rekordlari va multimillion dollarlik xususiy buyurtmalar qiymatiga ega afsonaviy avtomobillar.
+            <small class="est-note">(Bozor/auksion narxlari taxminiy baholash asosida ko‘rsatilgan)</small>
+          </p>
+        </div>
+        <div class="showcase-grid" id="mostExpensiveGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== RARE COLLECTION ==================== -->
+    <section class="section rare-section" id="rare-collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ULTRA-SCARCE HERITAGE</span>
+          <h2 class="section-title">RARE COLLECTION</h2>
+          <p class="section-subtitle">
+            1 nusxadan 25 nusxagacha ishlab chiqarilgan, muzeylar va yopiq garajlarning eng qimmatbaho javohirlari.
+          </p>
+        </div>
+        <div class="rare-grid" id="rareCollectionGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== LUXURY AUTOMOBILES ==================== -->
+    <section class="section luxury-section" id="luxury-automobiles">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">BESPOKE GRAND TOURERS</span>
+          <h2 class="section-title">LUXURY AUTOMOBILES</h2>
+          <p class="section-subtitle">
+            Qo‘lda ishlangan interyer, cheksiz qulaylik va W12/V12 quvvatini uyg‘unlashtirgan oliy toifa avtomobillar.
+          </p>
+        </div>
+        <div class="showcase-grid" id="luxuryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== NEW ARRIVALS ==================== -->
+    <section class="section arrivals-section" id="new-arrivals">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">NEXT-GEN ENGINEERING (2024–2026)</span>
+          <h2 class="section-title">NEW ARRIVALS</h2>
+          <p class="section-subtitle">
+            Gibrid va atmosferali V12/V16 texnologiyalarining eng so‘nggi avlodi — yangi davr giperkarlari.
+          </p>
+        </div>
+        <div class="showcase-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== EXCLUSIVE COLLECTION ==================== -->
+    <section class="section exclusive-section" id="exclusive-collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">TRACK-ONLY &amp; ATELIER PROGRAMMES</span>
+          <h2 class="section-title">EXCLUSIVE COLLECTION</h2>
+          <p class="section-subtitle">
+            Yo‘l cheklovlaridan ozod, faqat poyga trassalari va maxsus VIP dasturlar uchun yaratilgan ekstremal mashinalar.
+          </p>
+        </div>
+        <div class="showcase-grid" id="exclusiveGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== BRAND HISTORY ==================== -->
+    <section class="section history-section" id="brand-history">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">BIZ HAQIMIZDA • MARANELLO LEGACY</span>
+          <h2 class="section-title">BRAND HISTORY</h2>
+          <p class="section-subtitle">
+            1947-yilda Enzo Ferrari asos solgan muhandislik falsafasidan tortib zamonaviy hypercarlar imperiyasigacha.
+          </p>
+        </div>
+
+        <div class="history-layout reveal">
+          <div class="history-story">
+            <div class="history-badge">EST. 1947 • MARANELLO, ITALY</div>
+            <h3>Tezlik, Ehtiros va Mukammallik San’ati</h3>
+            <p>
+              <strong>FERRARI — ULTIMATE HYPERCAR COLLECTION</strong> platformasi dunyoning eng nufuzli 9 ta supercar va
+              hashamatli avtomobil brendlarini yagona raqamli galereyada jamlaydi. 1947-yilda birinchi 125 S modeli
+              Maranello darvozasidan chiqqanidan beri Ferrari nafaqat poyga g‘alabalari, balki avtomobil dizayni va
+              V12 muhandisligi standartini belgilab kelmoqda.
+            </p>
+            <p>
+              Ushbu katalogda 150 ta sara model — klassik 250 GTO va F40 afsonalaridan tortib eng yangi Ferrari F80,
+              Bugatti Tourbillon, Pagani Utopia va Koenigsegg CC850 kabi zamonaviy shoh asarlargacha jamlangan.
+            </p>
+            <div class="history-note">
+              <strong>Eslatma:</strong> Ushbu platforma demo kolleksiya katalogi hisoblanadi. Rasmiy ochiq manbalarda
+              tasdiqlanmagan narxlar va ishlab chiqarilgan nusxalar soni <em>taxminiy</em> deb belgilangan.
+            </div>
+          </div>
+
+          <div class="history-timeline">
+            <div class="timeline-item">
+              <span class="timeline-year">1947</span>
+              <div class="timeline-body">
+                <h4>Ferrari 125 S Tug‘ilishi</h4>
+                <p>Enzo Ferrari Maranelloda ilk 1.5L V12 dvigatelli avtomobilni taqdim etdi.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">1962</span>
+              <div class="timeline-body">
+                <h4>250 GTO Afsonasi</h4>
+                <p>Bor-yo‘g‘i 36 dona yaratilgan va tarixdagi eng qimmat kolleksiya avtomobiliga aylangan model.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">1987</span>
+              <div class="timeline-body">
+                <h4>Ferrari F40 Davri</h4>
+                <p>Enzo Ferrari shaxsan tasdiqlagan oxirgi flagman va 324 km/h chegarasini zabt etgan supercar.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2013</span>
+              <div class="timeline-body">
+                <h4>Gibrid Giperkar Inqilobi</h4>
+                <p>LaFerrari, McLaren P1 va Porsche 918 Spyder bilan "Muqaddas Uchlik" davri boshlandi.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">2026</span>
+              <div class="timeline-body">
+                <h4>Yangi Avlod Hypercarlar</h4>
+                <p>Ferrari F80, Bugatti Tourbillon va McLaren W1 yangi tezlik hamda texnologiya cho‘qqisini ochdi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CUSTOMER REVIEWS ==================== -->
+    <section class="section reviews-section" id="customer-reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">COLLECTOR TESTIMONIALS</span>
+          <h2 class="section-title">CUSTOMER REVIEWS</h2>
+          <p class="section-subtitle">
+            Xalqaro avtomobil kolleksionerlari va VIP mijozlarning platforma hamda eksklyuziv modellar haqidagi fikrlari.
+          </p>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="footer-logo-row">
+            <span class="brand-shield" aria-hidden="true">
+              <svg viewBox="0 0 64 80" width="32" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 6H56V42C56 58 43 70 32 76C21 70 8 58 8 42V6Z" fill="#C8A45D" stroke="#FFFFFF" stroke-width="2"/>
+                <path d="M12 10H52V41C52 54.5 41 65 32 70.5C23 65 12 54.5 12 41V10Z" fill="#080808"/>
+                <rect x="12" y="10" width="40" height="7" fill="#DC0000"/>
+                <path d="M35 23C32 23 29.5 25 28 28L23 35L27 37L25 46L21 53L25 55L30 47L33 56L37 55L35 45L41 42L43 37L38 35C40 31.5 41 27 38.5 24.5C37.5 23.5 36.2 23 35 23Z" fill="#C8A45D"/>
+              </svg>
+            </span>
+            <div>
+              <h3 class="footer-title">FERRARI — ULTIMATE HYPERCAR COLLECTION</h3>
+              <p class="footer-tagline">Dunyodagi eng noyob supercar va giperkarlarning premium raqamli ko‘rgazmasi.</p>
+            </div>
+          </div>
+          <p class="footer-disclaimer">
+            Ushbu veb-sayt ta’limiy va namoyish (demo katalog) maqsadida yaratilgan. Barcha buyurtmalar demo rejimida
+            saqlanadi va haqiqiy moliyaviy to‘lov amalga oshirilmaydi. Tasdiqlanmagan narx va nusxa sonlari taxminiy hisoblanadi.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Navigatsiya</h4>
+          <ul>
+            <li><a href="#hero">Bosh sahifa</a></li>
+            <li><a href="#catalog">Avtomobillar</a></li>
+            <li><a href="#limited-edition">Limited Edition</a></li>
+            <li><a href="#rare-collection">Noyob avtomobillar</a></li>
+            <li><a href="#brand-history">Biz haqimizda</a></li>
+            <li><a href="#footer" id="footerContactLink">Aloqa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>Ijtimoiy Tarmoqlar &amp; Aloqa</h4>
+          <ul class="social-links">
+            <li>
+              <a href="https://t.me" target="_blank" rel="noopener noreferrer">
+                <span class="social-dot"></span> Telegram
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <span class="social-dot"></span> Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+                <span class="social-dot"></span> YouTube
+              </a>
+            </li>
+          </ul>
+          <div class="footer-contact-info">
+            <p>Concierge (Demo): +998 90 000 19 47</p>
+            <p>Maranello / Tashkent Atelier</p>
+            <p>concierge@ferrari-hypercars.demo</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="creator-credit">WEBSITE CREATED BY <strong>NUMPONOV MIRODIL</strong></p>
+        <p class="copyright">Copyright © 2026. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CAR DETAIL MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="carModal" role="dialog" aria-modal="true" aria-labelledby="modalCarName">
+    <div class="modal-window car-detail-modal">
+      <button type="button" class="modal-close-btn" id="closeCarModal" aria-label="Oynani yopish">✕</button>
+      <div class="car-modal-body">
+        <div class="car-modal-gallery">
+          <div class="modal-main-image-wrap">
+            <img id="modalMainImage" src="" alt="" />
+            <span class="modal-limited-badge hidden" id="modalLimitedBadge">LIMITED EDITION</span>
+          </div>
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+
+        <div class="car-modal-info">
+          <div class="modal-brand-row">
+            <span class="modal-brand-pill" id="modalBrandName">FERRARI</span>
+            <span class="modal-year-pill" id="modalCarYear">2024</span>
+          </div>
+          <h2 class="modal-car-title" id="modalCarName">Car Name</h2>
+          <p class="modal-car-price" id="modalCarPrice">$0</p>
+
+          <div class="modal-specs-grid">
+            <div class="spec-box">
+              <span class="spec-label">Dvigatel</span>
+              <strong class="spec-val" id="modalEngine">-</strong>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Ot kuchi</span>
+              <strong class="spec-val" id="modalHp">-</strong>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Maksimal tezlik</span>
+              <strong class="spec-val" id="modalSpeed">-</strong>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">0–100 km/h</span>
+              <strong class="spec-val" id="modalAccel">-</strong>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Kuzov turi</span>
+              <strong class="spec-val" id="modalBodyType">-</strong>
+            </div>
+            <div class="spec-box">
+              <span class="spec-label">Ishlab chiqarilgan nusxalar</span>
+              <strong class="spec-val" id="modalUnits">-</strong>
+            </div>
+          </div>
+
+          <div class="modal-description">
+            <h4>Avtomobil haqida batafsil</h4>
+            <p id="modalDescription"></p>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modalBuyNowBtn">BUY NOW</button>
+            <button type="button" class="btn btn-outline-gold" id="modalAddToCartBtn">ADD TO CART</button>
+            <button type="button" class="btn-fav-toggle" id="modalFavoriteBtn" title="Sevimlilarga qo‘shish">♡</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CART DRAWER ==================== -->
+  <div class="drawer-backdrop hidden" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savatcha">
+    <div class="cart-header">
+      <div>
+        <h3>SAVATCHA</h3>
+        <span class="cart-sub" id="cartDrawerCount">0 ta avtomobil</span>
+      </div>
+      <button type="button" class="modal-close-btn" id="closeCartBtn" aria-label="Savatchani yopish">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Umumiy taxminiy qiymat:</span>
+        <strong id="cartTotalPrice">$0</strong>
+      </div>
+      <p class="cart-demo-note">Demo savatcha: narxlar ma’lumot uchun ko‘rsatilgan.</p>
+      <div class="cart-footer-btns">
+        <button type="button" class="btn btn-primary btn-full" id="cartCheckoutBtn">BUYURTMANI TASDIQLASH</button>
+        <button type="button" class="btn btn-outline-muted btn-full" id="clearCartBtn">Savatchani tozalash</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== BUY NOW / DEMO ORDER MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="modal-window order-modal">
+      <button type="button" class="modal-close-btn" id="closeOrderModal" aria-label="Yopish">✕</button>
+      <div class="order-modal-header">
+        <span class="demo-pill">DEMO BUYURTMA TIZIMI</span>
+        <h2 id="orderModalTitle">Avtomobil Buyurtma Rasmiylashtirish</h2>
+        <p>Bu demo katalog platformasi. Hech qanday haqiqiy to‘lov yechilmaydi; so‘rovingiz demo buyurtmalar tarixida saqlanadi.</p>
+      </div>
+
+      <form id="orderForm" class="order-form">
+        <div class="order-summary-card">
+          <div>
+            <span class="spec-label">Tanlangan avtomobil(lar)</span>
+            <strong id="orderCarName">-</strong>
+          </div>
+          <div class="order-price-col">
+            <span class="spec-label">Taxminiy narxi</span>
+            <strong id="orderCarPrice" class="gold-text">$0</strong>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="customerName">Ism va familiya *</label>
+            <input type="text" id="customerName" required placeholder="Masalan: Sardor Karimov" />
+          </div>
+          <div class="form-group">
+            <label for="customerPhone">Telefon raqami *</label>
+            <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="customerEmail">Elektron pochta *</label>
+          <input type="email" id="customerEmail" required placeholder="collector@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="customerNote">Qo‘shimcha izoh (rang, yetkazib berish yoki salon istagi)</label>
+          <textarea id="customerNote" rows="3" placeholder="Masalan: Rosso Corsa rangida va karbon paket bilan demo konsultatsiya..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">BUYURTMANI YUBORISH (DEMO)</button>
+      </form>
+
+      <div class="order-success hidden" id="orderSuccessBox">
+        <div class="success-icon">✓</div>
+        <h3>Demo Buyurtma Qabul Qilindi!</h3>
+        <p id="orderSuccessMessage"></p>
+        <p class="demo-disclaimer-small">Eslatma: Bu faqat demo tasdiqnoma — haqiqiy to‘lov amalga oshirilmadi.</p>
+        <button type="button" class="btn btn-outline-gold" id="orderDoneBtn">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SEARCH OVERLAY MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="quickSearchTitle">
+    <div class="modal-window search-modal">
+      <button type="button" class="modal-close-btn" id="closeSearchModal" aria-label="Qidiruvni yopish">✕</button>
+      <h2 id="quickSearchTitle">Tezkor Hypercar Qidiruvi</h2>
+      <div class="search-box search-box-lg">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7.5" />
+          <path d="M20 20L16.5 16.5" stroke-linecap="round" />
+        </svg>
+        <input type="search" id="quickSearchInput" placeholder="150 ta modeldan izlang (masalan: Daytona SP3, Bolide, Zonda...)" />
+      </div>
+      <div class="quick-search-results" id="quickSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- ==================== PROFILE MODAL ==================== -->
+  <div class="modal-backdrop hidden" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+    <div class="modal-window profile-modal">
+      <button type="button" class="modal-close-btn" id="closeProfileModal" aria-label="Profilni yopish">✕</button>
+      <div class="profile-header">
+        <div class="profile-avatar">VIP</div>
+        <div>
+          <span class="demo-pill">ATELIER COLLECTOR ACCOUNT (DEMO)</span>
+          <h2 id="profileModalTitle">Shaxsiy Kolleksiya Kabineti</h2>
+        </div>
+      </div>
+
+      <div class="profile-tabs">
+        <button type="button" class="profile-tab active" data-tab="orders">Demo Buyurtmalar (<span id="profileOrdersCount">0</span>)</button>
+        <button type="button" class="profile-tab" data-tab="favorites">Sevimlilar (<span id="profileFavsCount">0</span>)</button>
+      </div>
+
+      <div class="profile-tab-content" id="profileOrdersTab"></div>
+      <div class="profile-tab-content hidden" id="profileFavsTab"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
